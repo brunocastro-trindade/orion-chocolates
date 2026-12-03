@@ -145,7 +145,7 @@ const pt = {
       {
         year: "1980",
         title: "Superando desafios",
-        text: "A enchente de 1980 marcou um dos momentos mais desafiadores da história da Orion. Nesse mesmo ano, a loja mudou-se para a Rua Curt Hering, 226, e a fábrica foi transferida para o bairro Fortaleza. Mesmo diante das dificuldades, a empresa manteve seu compromisso com a qualidade e deu continuidade à sua trajetória de crescimento.",
+        text: "A enchente de 1980 marcou um dos momentos mais desafiadores da história da Orion, levando a loja para a Rua Curt Hering, 226, e a fábrica para o bairro Fortaleza no ano seguinte. Mesmo diante das dificuldades, a empresa manteve seu compromisso com a qualidade e deu continuidade à sua trajetória de crescimento.",
       },
       {
         year: "1983–1984",
@@ -346,7 +346,7 @@ const en: typeof pt = {
       {
         year: "1980",
         title: "Overcoming challenges",
-        text: "The 1980 flood marked one of the most challenging moments in Orion's history. That same year, the store moved to Rua Curt Hering, 226, and the factory relocated to the Fortaleza neighborhood. Even in the face of hardship, the company kept its commitment to quality and continued on its path of growth.",
+        text: "The 1980 flood marked one of the most challenging moments in Orion's history, leading the store to move to Rua Curt Hering, 226, and the factory to the Fortaleza neighborhood the following year. Even in the face of hardship, the company kept its commitment to quality and continued on its path of growth.",
       },
       {
         year: "1983–1984",
@@ -547,7 +547,7 @@ const es: typeof pt = {
       {
         year: "1980",
         title: "Superando desafíos",
-        text: "La inundación de 1980 marcó uno de los momentos más difíciles de la historia de Orion. Ese mismo año, la tienda se trasladó a la Rua Curt Hering, 226, y la fábrica se mudó al barrio Fortaleza. Incluso ante las dificultades, la empresa mantuvo su compromiso con la calidad y continuó su trayectoria de crecimiento.",
+        text: "La inundación de 1980 marcó uno de los momentos más difíciles de la historia de Orion, llevando la tienda a la Rua Curt Hering, 226, y la fábrica al barrio Fortaleza al año siguiente. Incluso ante las dificultades, la empresa mantuvo su compromiso con la calidad y continuó su trayectoria de crecimiento.",
       },
       {
         year: "1983–1984",
