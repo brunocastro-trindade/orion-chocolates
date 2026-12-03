@@ -122,6 +122,7 @@ const pt = {
     madeBy: "Feito por Sekoia",
   },
   nossaHistoria: {
+    timelineLabel: "Linha do tempo",
     eyebrow: "A Orion",
     title: "Nossa história",
     lead: "Desde 1958 transformando tradição, qualidade e paixão em chocolates finos que fazem parte da vida de gerações em Blumenau.",
@@ -147,9 +148,19 @@ const pt = {
         text: "A enchente de 1980 marcou um dos momentos mais desafiadores da história da Orion. Mesmo diante das dificuldades, a empresa manteve seu compromisso com a qualidade e deu continuidade à sua trajetória de crescimento.",
       },
       {
-        year: "2010",
+        year: "1983–1984",
+        title: "Uma nova geração à frente da Orion",
+        text: "Entre as enchentes de 1983 e 1984, Rolf Hoeltgebaum sucedeu Ewald Hoeltgebaum na direção da Orion. A loja mudou-se para a Rua Curt Hering, 226, e a fábrica foi transferida para o bairro Fortaleza.",
+      },
+      {
+        year: "1994",
         title: "Mais próxima dos clientes",
         text: "Com a inauguração da loja no Shopping Neumarkt, a Orion ampliou sua presença em Blumenau, oferecendo um espaço moderno para que ainda mais pessoas pudessem conhecer e apreciar seus chocolates finos.",
+      },
+      {
+        year: "2012",
+        title: "Chegada ao Shopping Park Europeu",
+        text: "A loja do Shopping Neumarkt foi transferida para o Shopping Park Europeu, onde permanece até hoje.",
       },
     ],
     mvv: [
@@ -159,7 +170,6 @@ const pt = {
     ],
     ctaText: "Quer conhecer os chocolates que essa história produziu?",
     ctaButton: "Conheça nossos produtos",
-    imagePlaceholder: "imagem",
   },
   qualidade: {
     titleLine1: "Qualidade",
@@ -313,6 +323,7 @@ const en: typeof pt = {
     madeBy: "Made by Sekoia",
   },
   nossaHistoria: {
+    timelineLabel: "Timeline",
     eyebrow: "About Orion",
     title: "Our history",
     lead: "Since 1958, turning tradition, quality and passion into fine chocolates that are part of generations' lives in Blumenau.",
@@ -338,9 +349,19 @@ const en: typeof pt = {
         text: "The 1980 flood marked one of the most challenging moments in Orion's history. Even in the face of hardship, the company kept its commitment to quality and continued on its path of growth.",
       },
       {
-        year: "2010",
+        year: "1983–1984",
+        title: "A new generation leads Orion",
+        text: "Between the floods of 1983 and 1984, Rolf Hoeltgebaum succeeded Ewald Hoeltgebaum at the helm of Orion. The store moved to Rua Curt Hering, 226, and the factory relocated to the Fortaleza neighborhood.",
+      },
+      {
+        year: "1994",
         title: "Closer to customers",
         text: "With the opening of the store at Shopping Neumarkt, Orion expanded its presence in Blumenau, offering a modern space for even more people to discover and enjoy its fine chocolates.",
+      },
+      {
+        year: "2012",
+        title: "Move to Shopping Park Europeu",
+        text: "The store moved from Shopping Neumarkt to Shopping Park Europeu, where it remains today.",
       },
     ],
     mvv: [
@@ -350,7 +371,6 @@ const en: typeof pt = {
     ],
     ctaText: "Want to try the chocolates this story produced?",
     ctaButton: "Discover our products",
-    imagePlaceholder: "image",
   },
   qualidade: {
     titleLine1: "Quality",
@@ -504,6 +524,7 @@ const es: typeof pt = {
     madeBy: "Hecho por Sekoia",
   },
   nossaHistoria: {
+    timelineLabel: "Cronología",
     eyebrow: "Sobre Orion",
     title: "Nuestra historia",
     lead: "Desde 1958 convirtiendo tradición, calidad y pasión en chocolates finos que forman parte de la vida de generaciones en Blumenau.",
@@ -529,9 +550,19 @@ const es: typeof pt = {
         text: "La inundación de 1980 marcó uno de los momentos más difíciles de la historia de Orion. Incluso ante las dificultades, la empresa mantuvo su compromiso con la calidad y continuó su trayectoria de crecimiento.",
       },
       {
-        year: "2010",
+        year: "1983–1984",
+        title: "Una nueva generación al frente de Orion",
+        text: "Entre las inundaciones de 1983 y 1984, Rolf Hoeltgebaum sucedió a Ewald Hoeltgebaum en la dirección de Orion. La tienda se trasladó a la Rua Curt Hering, 226, y la fábrica se mudó al barrio Fortaleza.",
+      },
+      {
+        year: "1994",
         title: "Más cerca de los clientes",
         text: "Con la inauguración de la tienda en el Shopping Neumarkt, Orion amplió su presencia en Blumenau, ofreciendo un espacio moderno para que aún más personas pudieran conocer y disfrutar sus chocolates finos.",
+      },
+      {
+        year: "2012",
+        title: "Traslado al Shopping Park Europeu",
+        text: "La tienda se trasladó del Shopping Neumarkt al Shopping Park Europeu, donde permanece hasta hoy.",
       },
     ],
     mvv: [
@@ -541,7 +572,6 @@ const es: typeof pt = {
     ],
     ctaText: "¿Quieres conocer los chocolates que esta historia produjo?",
     ctaButton: "Conoce nuestros productos",
-    imagePlaceholder: "imagen",
   },
   qualidade: {
     titleLine1: "Calidad",

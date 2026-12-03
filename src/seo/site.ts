@@ -80,7 +80,7 @@ export const ROUTES: RouteSeo[] = [
     path: "/nossa-historia",
     title: "Nossa história | Orion Chocolates, Blumenau desde 1958",
     description:
-      "Fundada em 1958 por Ewald e Nina Hoeltgebaum, a Orion Chocolates atravessa gerações em Blumenau: a fábrica de 1974, a enchente de 1980 e a loja de 2010.",
+      "Fundada em 1958 por Ewald e Nina Hoeltgebaum, a Orion Chocolates atravessa gerações em Blumenau: a sucessão de Ewald para Rolf, a abertura no Shopping Neumarkt em 1994 e a mudança para o Shopping Park Europeu em 2012.",
     breadcrumb: "Nossa história",
     priority: 0.8,
     changefreq: "yearly",
