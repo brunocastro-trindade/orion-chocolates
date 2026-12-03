@@ -8,11 +8,11 @@
 
 ## Prazos
 
-- Estimativa geral: 60 a 120 minutos para Blumenau.
+- Estimativa: 60 a 120 minutos para Blumenau e regiões próximas.
 - Em torno de 60 minutos quando o produto está em estoque.
 - Em datas como Natal e Páscoa pode chegar a ~120 minutos.
 - Entrega no mesmo dia em Blumenau: horário-limite para pedir é 17h.
-- Fora de Blumenau o prazo depende da forma de envio e da cidade.
+- Cidades mais distantes (ex.: Florianópolis): o prazo é maior e não há estimativa exata, pois depende da forma de envio e da cidade. Nunca informe 60 a 120 minutos para essas cidades; avise que pode demorar mais e oriente o cliente a confirmar o prazo pelo WhatsApp da unidade Centro.
 - Agendamento: permitido pelo site de delivery.
 - Encomendas personalizadas: o prazo é definido por consulta ao atendimento humano.
 

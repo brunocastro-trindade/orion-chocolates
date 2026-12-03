@@ -1,9 +1,10 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import { Plus } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
+import { getCurrentSeason } from "@/i18n/season";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -69,6 +70,7 @@ export default function FAQ() {
   const scope = useRef<HTMLDivElement>(null);
   const [openIndex, setOpenIndex] = useState<number | null>(0);
   const { t } = useLanguage();
+  const season = useMemo(() => getCurrentSeason(), []);
 
   useGSAP(
     () => {
@@ -108,7 +110,11 @@ export default function FAQ() {
             <FAQItem
               key={item.question}
               question={item.question}
-              answer={item.answer}
+              answer={
+                "seasonal" in item && item.seasonal && season
+                  ? t.faq.seasonalAnswers[season]
+                  : item.answer
+              }
               isOpen={openIndex === i}
               onToggle={() => setOpenIndex(openIndex === i ? null : i)}
             />
