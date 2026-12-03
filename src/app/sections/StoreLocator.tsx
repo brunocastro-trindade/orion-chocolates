@@ -13,7 +13,7 @@ import { useLanguage } from "@/i18n/LanguageContext";
 export const STORES = [
   {
     id: "itoupavaNorte" as const,
-    address: "R. 7 de Maio, 1600 - Itoupava Norte, Blumenau - SC, 89052-385",
+    address: "Rodovia Paul Fritz Kuehnrich, 1600 - Itoupava Norte, Blumenau - SC, 89052-380 | 1º Piso",
     lat: -26.8866763,
     lng: -49.0685402,
     hours: ["Segunda a Sábado: 10h - 22h", "Domingo: 14h - 20h"],
@@ -60,7 +60,7 @@ export function StoreLocatorMap() {
       L.marker([store.lat, store.lng], { icon: orionPinIcon })
         .addTo(map)
         .bindPopup(
-          `<span class="orion-popup-title">${t.stores[store.id]}</span><span class="orion-popup-address">${store.address}</span><span class="orion-popup-hours">${store.hours.join("<br />")}</span><a class="orion-popup-cta" href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(store.address)}" target="_blank" rel="noopener noreferrer">${t.storeLocator.mapCta}</a>`,
+          `<span class="orion-popup-title">${t.stores[store.id]}</span><span class="orion-popup-address">${store.address}</span><span class="orion-popup-hours">${store.hours.join("<br />")}</span><a class="orion-popup-cta" href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(store.address.split(" | ")[0])}" target="_blank" rel="noopener noreferrer">${t.storeLocator.mapCta}</a>`,
           { className: "orion-popup", closeButton: true },
         );
     });

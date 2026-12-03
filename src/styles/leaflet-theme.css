@@ -2,7 +2,7 @@
    styled with the site's fonts/colors/rounded pill language. */
 
 .orion-map .leaflet-tile-pane {
-  filter: sepia(55%) saturate(170%) hue-rotate(-24deg) brightness(0.5) contrast(1.1);
+  filter: sepia(55%) saturate(160%) hue-rotate(-24deg) brightness(0.6) contrast(1.6);
 }
 
 .orion-map {

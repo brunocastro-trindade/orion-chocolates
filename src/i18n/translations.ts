@@ -38,8 +38,8 @@ const pt = {
     galleryLead: "Bombons, trufas, tabletes e presentes feitos em Blumenau desde 1958, com a mesma receita que atravessa gerações.",
   },
   b2b: {
-    title: "Leve a qualidade da Orion para o seu negócio.",
-    lead: "Seja para presentear clientes e colaboradores ou para revender nossos chocolates finos, oferecemos condições especiais para compras em maior volume, com atendimento personalizado.",
+    title: "Adoce o dia de quem faz parte da sua empresa.",
+    lead: "Para presentear clientes, colaboradores e parceiros com nossos chocolates finos, oferecemos condições especiais para compras em maior volume, com atendimento personalizado.",
     cta: "Solicite um orçamento",
   },
   storeLocator: {
@@ -64,6 +64,14 @@ const pt = {
   faq: {
     eyebrow: "Dúvidas frequentes",
     title: "Perguntas frequentes",
+    seasonalAnswers: {
+      pascoa:
+        "Neste momento, a página de Produtos destaca o nosso Especial de Páscoa. Também produzimos bombons, tabletes, trufas e outros chocolates finos. Fale com a gente para conhecer tudo o que está disponível nas lojas.",
+      halloween:
+        "Neste momento, a página de Produtos destaca o nosso Especial de Halloween. Também produzimos bombons, tabletes, trufas e outros chocolates finos. Fale com a gente para conhecer tudo o que está disponível nas lojas.",
+      natal:
+        "Neste momento, a página de Produtos destaca o nosso Especial de Natal: Sino Dourado, Bota de Natal e Papai Noel. Também produzimos bombons, tabletes, trufas e outros chocolates finos. Fale com a gente para conhecer tudo o que está disponível nas lojas.",
+    },
     items: [
       {
         question: "Onde posso encontrar os chocolates Orion?",
@@ -72,13 +80,15 @@ const pt = {
       },
       {
         question: "Quais sabores de chocolate vocês oferecem?",
+        // fora dos períodos sazonais; durante Páscoa/Halloween/Natal usa faq.seasonalAnswers
+        seasonal: true,
         answer:
-          "Neste momento, a página de Produtos destaca o nosso Especial de Natal: Sino Dourado, Bota de Natal e Papai Noel. Também produzimos bombons, tabletes, trufas e outros chocolates finos. Fale com a gente para conhecer tudo o que está disponível nas lojas.",
+          "Produzimos bombons, tabletes, trufas e outros chocolates finos. Fale com a gente para conhecer tudo o que está disponível nas lojas.",
       },
       {
-        question: "Vocês vendem para revenda ou em grande quantidade?",
+        question: "Vocês vendem em grande quantidade para empresas?",
         answer:
-          "Sim! Oferecemos condições especiais para presentear clientes e colaboradores ou para revenda, com atendimento personalizado. É só solicitar um orçamento na seção \"Leve a qualidade da Orion para o seu negócio\".",
+          "Sim! Oferecemos condições especiais para presentear clientes, colaboradores e parceiros, com atendimento personalizado. É só solicitar um orçamento na seção \"Adoce o dia de quem faz parte da sua empresa\".",
       },
       {
         question: "Como faço para trabalhar na Orion?",
@@ -220,8 +230,8 @@ const en: typeof pt = {
     galleryLead: "Bonbons, truffles, bars and gifts made in Blumenau since 1958, with the same recipe passed down through generations.",
   },
   b2b: {
-    title: "Bring Orion's quality to your business.",
-    lead: "Whether it's gifting clients and employees or reselling our fine chocolates, we offer special conditions for larger orders, with personalized service.",
+    title: "Sweeten the day of everyone who is part of your company.",
+    lead: "To gift clients, employees and partners with our fine chocolates, we offer special conditions for larger orders, with personalized service.",
     cta: "Request a quote",
   },
   storeLocator: {
@@ -246,6 +256,14 @@ const en: typeof pt = {
   faq: {
     eyebrow: "Frequently asked",
     title: "Frequently asked questions",
+    seasonalAnswers: {
+      pascoa:
+        "Right now, our Products page features our Easter Special. We also make bonbons, bars, truffles and other fine chocolates. Get in touch to see everything available in our stores.",
+      halloween:
+        "Right now, our Products page features our Halloween Special. We also make bonbons, bars, truffles and other fine chocolates. Get in touch to see everything available in our stores.",
+      natal:
+        "Right now, our Products page features our Christmas Special: Golden Bell, Christmas Stocking and Santa Claus. We also make bonbons, bars, truffles and other fine chocolates. Get in touch to see everything available in our stores.",
+    },
     items: [
       {
         question: "Where can I find Orion chocolates?",
@@ -254,13 +272,14 @@ const en: typeof pt = {
       },
       {
         question: "What chocolate flavors do you offer?",
+        seasonal: true,
         answer:
-          "Right now, our Products page features our Christmas Special: Golden Bell, Christmas Stocking and Santa Claus. We also make bonbons, bars, truffles and other fine chocolates. Get in touch to see everything available in our stores.",
+          "We make bonbons, bars, truffles and other fine chocolates. Get in touch to see everything available in our stores.",
       },
       {
-        question: "Do you sell for resale or in bulk?",
+        question: "Do you sell in bulk to companies?",
         answer:
-          "Yes! We offer special conditions for gifting clients and employees, or for resale, with personalized service. Just request a quote in the \"Bring Orion's quality to your business\" section.",
+          "Yes! We offer special conditions for gifting clients, employees and partners, with personalized service. Just request a quote in the \"Sweeten the day of everyone who is part of your company\" section.",
       },
       {
         question: "How do I apply to work at Orion?",
@@ -402,8 +421,8 @@ const es: typeof pt = {
     galleryLead: "Bombones, trufas, tabletas y regalos hechos en Blumenau desde 1958, con la misma receta que atraviesa generaciones.",
   },
   b2b: {
-    title: "Lleva la calidad de Orion a tu negocio.",
-    lead: "Ya sea para regalar a clientes y colaboradores o para revender nuestros chocolates finos, ofrecemos condiciones especiales para compras de mayor volumen, con atención personalizada.",
+    title: "Endulza el día de quienes forman parte de tu empresa.",
+    lead: "Para regalar nuestros chocolates finos a clientes, colaboradores y socios, ofrecemos condiciones especiales para compras de mayor volumen, con atención personalizada.",
     cta: "Solicita un presupuesto",
   },
   storeLocator: {
@@ -428,6 +447,14 @@ const es: typeof pt = {
   faq: {
     eyebrow: "Preguntas frecuentes",
     title: "Preguntas frecuentes",
+    seasonalAnswers: {
+      pascoa:
+        "En este momento, la página de Productos destaca nuestro Especial de Pascua. También elaboramos bombones, tabletas, trufas y otros chocolates finos. Contáctanos para conocer todo lo disponible en nuestras tiendas.",
+      halloween:
+        "En este momento, la página de Productos destaca nuestro Especial de Halloween. También elaboramos bombones, tabletas, trufas y otros chocolates finos. Contáctanos para conocer todo lo disponible en nuestras tiendas.",
+      natal:
+        "En este momento, la página de Productos destaca nuestro Especial de Navidad: Campana Dorada, Bota de Navidad y Papá Noel. También elaboramos bombones, tabletas, trufas y otros chocolates finos. Contáctanos para conocer todo lo disponible en nuestras tiendas.",
+    },
     items: [
       {
         question: "¿Dónde puedo encontrar los chocolates Orion?",
@@ -436,13 +463,14 @@ const es: typeof pt = {
       },
       {
         question: "¿Qué sabores de chocolate ofrecen?",
+        seasonal: true,
         answer:
-          "En este momento, la página de Productos destaca nuestro Especial de Navidad: Campana Dorada, Bota de Navidad y Papá Noel. También elaboramos bombones, tabletas, trufas y otros chocolates finos. Contáctanos para conocer todo lo disponible en nuestras tiendas.",
+          "Elaboramos bombones, tabletas, trufas y otros chocolates finos. Contáctanos para conocer todo lo disponible en nuestras tiendas.",
       },
       {
-        question: "¿Venden para reventa o en grandes cantidades?",
+        question: "¿Venden en grandes cantidades para empresas?",
         answer:
-          "¡Sí! Ofrecemos condiciones especiales para regalar a clientes y colaboradores o para reventa, con atención personalizada. Solo tienes que solicitar un presupuesto en la sección \"Lleva la calidad de Orion a tu negocio\".",
+          "¡Sí! Ofrecemos condiciones especiales para regalar a clientes, colaboradores y socios, con atención personalizada. Solo tienes que solicitar un presupuesto en la sección \"Endulza el día de quienes forman parte de tu empresa\".",
       },
       {
         question: "¿Cómo puedo trabajar en Orion?",

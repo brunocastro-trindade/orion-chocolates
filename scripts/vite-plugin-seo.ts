@@ -543,7 +543,7 @@ function fatosEssenciais(lojas: Loja[]): string {
     `- Fundação: 1958, em Blumenau (Santa Catarina, Brasil), por Ewald e Nina Hoeltgebaum.`,
     `- Atividade: fabricação e venda de chocolates finos, bombons, trufas, tabletes e presentes.`,
     `- Lojas próprias: ${lojas.length}, ambas em Blumenau (SC).`,
-    `- Vendas para empresas: condições especiais para presentes corporativos e revenda, com orçamento personalizado.`,
+    `- Vendas para empresas: condições especiais para presentes corporativos, com orçamento personalizado.`,
     ...(ORG.email ? [`- E-mail: ${ORG.email}`] : []),
     ...ORG.sameAs.map((u) => `- Perfil oficial: ${u}`),
   ].join("\n");
