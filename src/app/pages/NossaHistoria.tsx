@@ -6,6 +6,7 @@ import { Target, Eye, HeartHandshake } from "lucide-react";
 import NavBarFrame from "@/app/components/NavBarFrame";
 import Footer from "@/app/components/Footer";
 import { useNavScale } from "@/app/hooks/useNavScale";
+import { useIsMobile } from "@/app/hooks/useIsMobile";
 import { useLanguage } from "@/i18n/LanguageContext";
 import type { Translations } from "@/i18n/translations";
 import imgHistoria1958 from "@/assets/images/historia-1958-fundadores.webp";
@@ -44,10 +45,12 @@ const MILESTONE_IMAGES: Partial<Record<string, string>> = {
   "2012": imgLojaParkEuropeu,
 };
 
-function HistoryTimeline({ milestones, label, headerHeight }: {
+function HistoryTimeline({ milestones, label, headerHeight, logoBottom }: {
   milestones: Milestone[];
   label: string;
   headerHeight: number;
+  /** onde termina o selo do logo, que desce abaixo do header */
+  logoBottom: number;
 }) {
   const scope = useRef<HTMLElement>(null);
   const list = useRef<HTMLOListElement>(null);
@@ -95,7 +98,13 @@ function HistoryTimeline({ milestones, label, headerHeight }: {
         ref={navigation}
         aria-label={label}
         className="sticky z-20 mb-8 flex flex-wrap justify-center gap-1 border-y p-2 backdrop-blur-md"
-        style={{ top: headerHeight, borderColor: DARK_BORDER, background: `${DARK_BG}f2` }}
+        style={{
+          top: headerHeight,
+          // o selo do logo desce abaixo do header: os anos começam logo depois dele
+          paddingTop: Math.max(8, logoBottom - headerHeight + 8),
+          borderColor: DARK_BORDER,
+          background: `${DARK_BG}f2`,
+        }}
       >
         {milestones.map(({ year }) => (
           <a
@@ -165,7 +174,10 @@ function HistoryTimeline({ milestones, label, headerHeight }: {
 
 export default function NossaHistoria() {
   const scale = useNavScale();
+  const isMobile = useIsMobile();
   const { t } = useLanguage();
+  // altura do selo do logo em navigation-menu-4 (h-20 no celular, md:h-28 no desktop escalado)
+  const logoBottom = isMobile ? 80 : 112 * scale;
 
   return (
     <div className="relative min-h-screen" style={{ background: DARK_BG, color: DARK_TEXT, fontFamily: HISTORY_BODY_FONT }}>
@@ -202,6 +214,7 @@ export default function NossaHistoria() {
           milestones={t.nossaHistoria.milestones}
           label={t.nossaHistoria.timelineLabel}
           headerHeight={64 * scale}
+          logoBottom={logoBottom}
         />
 
         <section className="mt-16 grid gap-4 sm:mt-20 sm:grid-cols-3">
