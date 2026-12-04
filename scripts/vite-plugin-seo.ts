@@ -8,8 +8,8 @@
 //     title, description, canonical, Open Graph, Twitter, JSON-LD (@graph) e o
 //     conteúdo da página em HTML estático dentro de #root (o React substitui
 //     esse conteúdo ao montar);
-//  2. gera dist/spa-fallback.html (noindex) para URLs desconhecidas — o
-//     vercel.json reescreve para ele, evitando "soft 404" com canonical da home;
+//  2. gera dist/404.html (noindex) para URLs desconhecidas — a Vercel o serve
+//     com status 404, evitando "soft 404" com canonical da home;
 //  3. gera robots.txt, sitemap.xml, llms.txt, llms-full.txt,
 //     .well-known/ai.txt e ai/summary.json.
 //
@@ -40,6 +40,11 @@ const ROOT = path.resolve(__dirname, "..");
 const BUILD_DATE = new Date().toISOString().slice(0, 10);
 
 // Coordenadas das lojas (mesmas do mapa em src/app/sections/StoreLocator.tsx).
+// Foto real da fachada (em /public/lojas). Sem foto, usa a imagem padrão do site.
+const STORE_IMAGE: Record<string, string> = {
+  park_europeu: `${SITE_URL}/lojas/park-europeu.webp`,
+};
+
 const STORE_GEO: Record<string, { lat: number; lng: number }> = {
   centro: { lat: -26.9210373, lng: -49.0653646 },
   park_europeu: { lat: -26.8866763, lng: -49.0685402 },
@@ -249,7 +254,8 @@ function orgNode(lojas: Loja[]) {
 function postalAddress(l: Loja) {
   return {
     "@type": "PostalAddress",
-    streetAddress: l.street,
+    // referência de localização entre parênteses fica no texto, não no endereço postal
+    streetAddress: l.street.replace(/\s*\([^)]*\)/g, ""),
     addressLocality: l.cidade,
     addressRegion: l.uf,
     postalCode: l.cep,
@@ -264,7 +270,7 @@ function lojaNode(l: Loja) {
     "@id": `${SITE_URL}/#loja-${l.key}`,
     name: `${ORG.name} — ${l.nome}`,
     url: `${SITE_URL}/`,
-    image: DEFAULT_OG_IMAGE,
+    image: STORE_IMAGE[l.key] ?? DEFAULT_OG_IMAGE,
     parentOrganization: { "@id": ORG_ID },
     address: postalAddress(l),
     ...(geo && { geo: { "@type": "GeoCoordinates", latitude: geo.lat, longitude: geo.lng } }),
@@ -722,7 +728,8 @@ function summaryJson(lojas: Loja[]): string {
 
 function checaRotas() {
   const main = fs.readFileSync(path.join(ROOT, "src/main.tsx"), "utf8");
-  const rotas = [...main.matchAll(/<Route\s+path="([^"]+)"/g)].map((m) => m[1]);
+  // "*" é o curinga de URL desconhecida (servida pelo 404.html), não uma página
+  const rotas = [...main.matchAll(/<Route\s+path="([^"]+)"/g)].map((m) => m[1]).filter((p) => p !== "*");
   const faltando = rotas.filter((p) => !ROUTES.some((r) => r.path === p));
   if (faltando.length) {
     throw new Error(`[seo] rotas em src/main.tsx sem metadados em src/seo/site.ts: ${faltando.join(", ")}`);
@@ -749,7 +756,9 @@ export default function seoPlugin(): Plugin {
         fs.writeFileSync(file, content);
       };
 
-      write("spa-fallback.html", renderFallback(template));
+      // Sem rewrite genérico no vercel.json: URL desconhecida recebe este
+      // 404.html com status 404 de verdade (e noindex), não um "soft 404".
+      write("404.html", renderFallback(template));
       for (const r of ROUTES) {
         // /produtos -> produtos.html (servido em /produtos via "cleanUrls" no vercel.json).
         write(r.path === "/" ? "index.html" : `${r.path.slice(1)}.html`, renderPage(template, r, lojas));

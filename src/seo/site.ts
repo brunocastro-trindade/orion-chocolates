@@ -40,7 +40,11 @@ export const ORG: {
   logo: `${SITE_URL}/logo-512.png`,
   // Perfis oficiais. Acrescentar Facebook, Google Business Profile, LinkedIn,
   // Wikidata etc. quando existirem — reforçam a entidade para buscadores e IAs.
-  sameAs: ["https://instagram.com/chocolatesorion", "https://linktr.ee/chocolatesorion"],
+  sameAs: [
+    "https://www.instagram.com/chocolatesorion/",
+    "https://www.facebook.com/chocolatesfinosorion",
+    "https://linktr.ee/chocolatesorion",
+  ],
 };
 
 export type RouteSeo = {
@@ -61,7 +65,7 @@ export const ROUTES: RouteSeo[] = [
     path: "/",
     title: "Orion Chocolates | Chocolates finos em Blumenau desde 1958",
     description:
-      "Desde 1958, a Orion Chocolates produz chocolates finos em Blumenau (SC). Conheça nossos sabores, nossas lojas no Centro e no Shopping Park Europeu e as condições para empresas.",
+      "Chocolates finos produzidos em Blumenau (SC) desde 1958: bombons, trufas, tabletes e presentes. Lojas no Centro e no Shopping Park Europeu.",
     ogType: "website",
     breadcrumb: "Início",
     priority: 1.0,
@@ -80,7 +84,7 @@ export const ROUTES: RouteSeo[] = [
     path: "/nossa-historia",
     title: "Nossa história | Orion Chocolates, Blumenau desde 1958",
     description:
-      "Fundada em 1958 por Ewald e Nina Hoeltgebaum, a Orion Chocolates atravessa gerações em Blumenau: a sucessão de Ewald para Rolf, a abertura no Shopping Neumarkt em 1994 e a mudança para o Shopping Park Europeu em 2012.",
+      "Fundada em 1958 por Ewald e Nina Hoeltgebaum, a Orion Chocolates atravessa gerações em Blumenau: enchentes, sucessão e lojas no Centro e no Park Europeu.",
     breadcrumb: "Nossa história",
     priority: 0.8,
     changefreq: "yearly",
